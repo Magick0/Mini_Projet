@@ -1,0 +1,27 @@
+1. Le revenu du demandeur influence-t-il l'approbation ?
+Non. Le taux d'approbation est de 68 à 69 % dans chacun des quatre quarts de revenus, du plus faible au plus élevé. Le revenu médian est quasiment identique chez les acceptés (3 813) et chez les refusés (3 834), avec p = 0,92. Le revenu du co-demandeur et le revenu total ne jouent pas non plus (p = 0,39 et p = 0,71). Avoir un co-demandeur aide un peu (72 % contre 65 %), mais la différence n'est pas significative (p = 0,076).
+
+2. Le montant demandé joue-t-il un rôle ?
+Très peu. Le montant médian est de 128 chez les acceptés comme chez les refusés (p = 0,40). Les prêts les plus élevés (plus de 165) sont un peu moins acceptés (64 % contre 69 à 73 % ailleurs), mais l'effet est faible et non significatif. Le rapport montant/revenu n'a pas d'effet clair : l'approbation reste entre 76 et 84 % dans chaque cinquième de dossiers.
+
+3. Un historique de crédit positif augmente-t-il les chances ?
+Oui, c'est l'effet le plus fort de tout le jeu de données : 80 % d'approbation avec un bon historique contre 8 % avec un mauvais (p < 0,001). Les dossiers sans historique renseigné sont acceptés à 74 %.
+
+4. L'éducation ou la situation familiale influencent-elles l'approbation ?
+Un peu, avec des nuances :
+
+Marié(e) : 72 % contre 63 % (p = 0,03). L'effet persiste quand on ne garde que les bons historiques (83 % contre 72 %, p = 0,009).
+Diplômé : 71 % contre 61 % (p = 0,04). Mais l'effet disparaît parmi les bons historiques (80 % contre 75 %, p = 0,30). Il vient donc surtout du lien entre éducation et historique de crédit.
+Personnes à charge, genre, indépendant : aucun effet significatif.
+
+À signaler : ces liens sont des corrélations, pas des preuves de causalité. Les couples ont par exemple plus souvent un co-demandeur.
+
+5. Quel montant peut-on accorder selon les revenus ?
+Les données ne montrent pas de plafond qui déclencherait des refus. Elles décrivent seulement ce qui a été accordé, en supposant que le revenu est mensuel et le montant en milliers (hypothèse à vérifier dans la description de la source) :
+
+Pour les dossiers acceptés, le montant augmente avec le revenu : montant ≈ 78 + 0,0095 × revenu (R² = 0,43). Chaque tranche de 1 000 de revenu en plus correspond à environ 9,5 de prêt en plus.
+En pratique, le montant médian accordé vaut environ 24 mois de revenu, et 90 % des prêts acceptés restent sous environ 31 mois de revenu. Ce seuil peut servir de repère prudent, avec cette réserve.
+Les refusés ont un rapport comparable (médiane de 24 mois), donc ce ratio n'explique pas les refus.
+
+6. Quel est le facteur le plus impactant ?
+L'historique de crédit. C'est la seule variable qui améliore la prédiction : 80,9 % de précision avec elle seule, contre 68,7 % sans rien (accorder à tous). Son lien avec la décision (Cramér V = 0,54) est bien plus fort que celui de la zone du bien (0,14), qui vient en deuxième, puis de la situation maritale (0,09) et de l'éducation (0,08).
